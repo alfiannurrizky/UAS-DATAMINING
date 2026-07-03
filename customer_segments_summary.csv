@@ -1,0 +1,6 @@
+Cluster_KMeans,Age,Annual Income (k$),Spending Score (1-100),Gender_Female_Ratio,Customer_Count,Segment_Name
+0,41.42168674698795,55.036144578313255,50.66265060240964,0.5783132530120482,83,"Standard / Middle Class (Medium Income, Medium Spending)"
+1,40.60526315789474,84.55263157894737,18.44736842105263,0.47368421052631576,38,"Careful / Sensible (High Income, Low Spending)"
+2,33.05263157894737,84.76315789473684,82.26315789473684,0.5263157894736842,38,"Cluster target (High Income, High Spending)"
+3,48.3,26.85,20.5,0.6,20,"Frugal / Conservative (Low Income, Low Spending)"
+4,25.952380952380953,25.61904761904762,78.28571428571429,0.6666666666666666,21,"Impulsive / Careless (Low Income, High Spending)"
